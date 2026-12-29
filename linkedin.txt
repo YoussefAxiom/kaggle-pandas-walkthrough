@@ -1,0 +1,3 @@
+العنوان: Pandas walkthrough: six data-manipulation patterns with tests
+الوصف: Loading, selecting, summarising, grouping, cleaning and merging a DataFrame, each step isolated in a tested function.
+المهارات: Pandas, Data Analysis, Python, Data Cleaning

@@ -1,0 +1,9 @@
+id,country,description,points,price,province,variety,winery
+1,US,Aromas include tropical fruit and citrus,96,235.0,California,Cabernet Sauvignon,Heitz
+2,Spain,Ripe aromas of fig and cassis,96,110.0,Northern Spain,Tinta de Toro,Bodega Carmen
+3,US,Blackberry and plum with a fruity finish,90,45.0,California,Merlot,Staglin
+4,France,Peachy and fresh with a tropical note,88,32.0,Champagne,Champagne Blend,Gosset
+5,Italy,Crisp and light,87,,Northeastern Italy,Pinot Grigio,Alois Lageder
+6,Australia,Rich and fruity with dark chocolate,95,350.0,Victoria,Muscat,Chambers
+7,US,Lean and mineral,92,60.0,Oregon,Pinot Noir,Beaux Freres
+8,France,Smoky and complex,97,180.0,Bordeaux,Bordeaux Blend,Chateau Margaux
